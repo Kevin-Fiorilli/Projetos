@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha página de perfil </title>
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        p > span  {
+            color: yellow;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+        <h1>Kevin Fiorilli </h1>
+    <p>Idade : 16 anos </p>
+    <p>Cidade : <span class="destaque">São Jose Rio Preto - SP</span> </p>
+    <ul>
+        <li>Pedalar</li>
+        <li>Programar</li>
+        <li>Jogar</li>
+    </ul>
+    <a href="https://www.cursoemvideo.com/" target="_blank">Curso em video</a>
+    <script>
+       var nome = window.prompt("Qual é o seu nome? ")
+       
+       var nascimento = Number(window.prompt("Em que ano voce nasceu? "))
+
+       var idade = 2026 - nascimento
+
+       window.alert("Olá, " + nome + "! Voce faz " + idade + " anos em 2026. ")
+
+       if(idade >= 18) {
+                window.alert(" Voce é maior de idade! ")
+       }else{
+        window.prompt("V oce é menor de idade! ")
+       }
+    </script>
+</body>
+</html>
