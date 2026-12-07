@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+
+    <style>
+
+    </style>
+</head>
+<body>
+        <h1>Exemplo de formulario</h1>
+        <form action="cadsatro.js" method="get" autocomplete="on">
+          <fieldset>
+            <legend>Esportes favoritos</legend>
+            <input type="checkbox" name="esfut" id="iesfut"> <label for="iesfut">Futebol</label>
+            <br>
+            <input type="checkbox" name="esbas" id="iesbas"><label for="iesbas"> basquete</label>
+            <br>
+            <input type="checkbox" name="esnat" id="iesnat" checked> <label  for="iesnat">natação</label> <!-- checked ja fica marcado o item automaticamente -->
+            <br>
+            <input type="checkbox" name="esbike" id="iesbike"> <label for="iesbike">bike</label>
+            <br>
+            <input type="checkbox" name="eslut" id="ieslut"> <label for="ieslut">luta</label>
+            <br>
+            <input type="checkbox" name="esvol" id="iesvol"> <label for="iesvol">volei</label>
+          </fieldset>
+            <p>
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Limpar">
+            </p>
+            <fieldset>
+                <legend>Sexo</legend>
+                <input type="radio" name="sexo" id="isexmas"><label for="isexmas">Masculino</label> <br>
+                <input type="radio" name="sexo" id="isexfem"><label for="isexfem">femino</label>
+            </fieldset>
+        </form>
+</body>
+</html>

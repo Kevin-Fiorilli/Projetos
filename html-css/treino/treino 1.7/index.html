@@ -1,11 +1,167 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tabela de Usuário </title>
+    <title>Formulário</title>
 </head>
 <body>
-    
+        <h1>Tela de Cadastro de Formulário </h1>
+     <form action="#" autocomplete="off" method="get">
+    <fieldset id="CampodeDadosPessoais">
+
+         <legend>Dados Pessoais</legend>
+           <p>
+            
+            <label for="iNome">Nome:</label>
+            <input type="text" name="nome" id="iNome" required minlength="5" maxlength="20" placeholder="Nome Completo">
+           </p>
+           
+           <p>
+            <label for="Iendereco">Endereço:</label>
+            <input type="text" name="endereco" id="Iendereco" required placeholder="Digite seu Endereço">
+           </p>
+           <p>
+            <label for="estados">Escolhe um Estado : </label>
+            <select name="estados" id="estado_escolhido">
+                <option value="">Escolha o seu estado....</option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+                <option value=""></option>
+            </select>
+           </p>
+           <p>
+             <label for="Iestadocivil">Estado Civil</label>
+
+                <select name="estadocivil" id="Iestadocivil">
+                    <option value="">Escolha seu estado civil...</option>
+                    <option value=""></option>
+                    <option value=""></option>
+                    <option value=""></option>
+                    <option value=""></option>
+                    <option value=""></option>
+                </select>
+           </p>
+           <p>
+            <label for="Ipaís">País</label>
+            <input type="text" name="Pais" id="Ipaís" required placeholder="Digite seu país">
+           </p>
+           <p>
+            <label for="Icpf">CPF</label>
+            <input type="text" id="Icpf" name="cpf" placeholder="000.000.000-00" maxlength="14" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" required >
+           </p>
+
+           
+           <p>
+            <label for="Irg">RG</label>
+            <input type="text" id="Irg" name="rg" required maxlength="14" placeholder="Digite seu RG">
+           </p>
+
+           <p>
+            <label for="Icep">CEP</label>
+            <input type="text" id="Icep" name="cep" required maxlength="9" placeholder="00000-000" inputmode="numeric"> 
+           </p>
+
+           <p>
+            <label for="Ibairro">Bairro</label>
+            <input type="text" required name="bairro" id="Ibairro" placeholder="Digite seu Bairro">
+           </p>
+
+           <p>
+            <label for="Icamp">Comp</label>
+            <input type="text" placeholder="Complemento" maxlength="20" minlength="5">
+           </p>
+
+           <p>
+            <label for="Icidade">Cidade</label>
+            <input type="text" required name="cidade" id="Icidade"  minlength="3" maxlength="30" placeholder="Digite sua cidade">
+           </p>
+
+           <p>
+            <label for="Idata-Nascimento">Data Nasc.</label>
+            <input type="date" name="data de nascimento" id="Idata-Nascimento" required>
+           </p>
+
+           <p>
+            <label for="Isexo">Sexo</label>
+            <select name="sexo" id="Isexo">
+                <option value="">Escolha seu sexo</option>
+                <option value="M">Masculino</option>
+                <option value="F">Feminino</option>
+            </select>
+           </p>
+    </fieldset>
+
+    <fieldset id="CampodeDadosProfissional">
+        <legend>Dados Profissonais</legend>
+        <label for="Iescol">Escolaridade</label>
+        <select name="escolaridade" id="Iescol">
+            <option value="">Selecione o seu nível de escolaridade</option>
+            <option value=""></option>
+            <option value=""></option>
+            <option value=""></option>
+            <option value=""></option>
+            <option value=""></option>
+            <option value=""></option>
+            <option value=""></option>
+            <option value=""></option>
+            <option value=""></option>
+            <option value=""></option>
+        </select>
+        
+        <p>
+            <label for="Iempresa">Empresa</label>
+            <input type="text" required placeholder="Digite nome da sua empresa" id="Iempresa" name="empresa" autocomplete="organization">
+        </p>
+
+        <p>
+            <label for="Iprofissao">Profissão</label>
+            <input type="text" required  minlength="2" maxlength="80" id="Iprofissao" name="profissao" placeholder="Digite sua profissão">
+        </p>
+
+        <p>
+            <label for="Icargo">Cargo</label>
+            <input type="text" name="cargo" id="Icargo" placeholder="Digite seu cargo" required>
+        </p>
+
+        <label for="Irenda">Renda (R$)</label>
+        <input type="number" id="Irenda" name="renda" inputmode="numeric" placeholder="digite sua renda mensal" required  step="0.1">
+    </fieldset>
+
+    <fieldset>
+        <legend>Possui alguma deficiencia</legend>
+
+        <p>
+            <!-- campo de pergunta se a pessoa tme algum cosia sim ou nao -->
+        </p>
+
+        <p>
+            <!-- outro campo caso sim qual -->
+        </p>
+    </fieldset>
+     </form>
 </body>
 </html>
