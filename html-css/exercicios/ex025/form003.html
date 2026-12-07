@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+      <h1>Teste de Formulario</h1>
+      <form action="cadastro.js" method="get" autocomplete="on">
+        <p>
+            <label for="inome">Nome</label>
+            <input type="text" name="nome" id="inome" required-maxlength="30" placeholder="Nome Completo" autocomplete="name" required>
+        </p>
+        <p>
+            <label for="imedia">Média</label>
+            <input type="number" name="media" id="imedia" min="0" max="10" placeholder="0 a 10 " step="0.5" required>
+        </p>
+        <p>
+            <label for="imes">Período Letivo</label>
+            <input type="month" name="mes" id="imes" value="2026-12">
+        </p>
+        <p>
+            <label for="idatames">Data e hora</label>
+            <input type="datetime-local" name="data e hora" id="idatames">
+        </p>
+        <p>
+            <label for="icolor">Sei la </label>
+            <input type="color" name="cor" id="icolo">
+        </p>
+        <p>
+            <label for="icheck">Checkbox</label>
+            <input type="checkbox" name="checkbox" id="icheck">
+        </p>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+      </form>
+</body>
+</html>
