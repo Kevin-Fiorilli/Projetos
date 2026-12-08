@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+     <h1>Exemplo de formulario</h1>
+     <form action="cadastro.js" method="post" autocomplete="off">
+
+        <p>
+            <label for="iest">Esatdo</label>
+            <select name="estado" id="iest">
+                <optgroup label="Região do suldeste">
+                    
+                    <option value="">-- Escolha -- </option>
+                    <option value="SP">São paulo</option>
+                    <option value="RJ">Rio De janeiro</option>
+                    <option value="MG">Minas gerais</option>
+                </optgroup>
+
+                <optgroup label="Regiao do sul">
+
+                    <option value="SC">Santa catarina</option>
+                    <option value="RS">Rio grande do sul</option>
+                    <option value="PR">PARANA</option>
+                </optgroup>
+            </select>
+        </p>
+
+        <p>
+            <label for="iProf">Profissao</label>
+            <input type="text" name="prof" id="iProf" list="lstprof">
+            <datalist id="lstprof">
+                    <option value="PG">Programador</option>
+                    <option value="MD">Medico</option>
+                    <option value="MC">Mecanico</option>
+                    <option value="cr">Corretor</option>
+            </datalist>
+        </p>
+
+        <p>
+            <label for="Imsg">Mensagem :: </label>
+            <textarea name="msg" id="Imgs" cols="30" rows="10"></textarea>
+        </p>
+     </form>
+</body>
+</html>
