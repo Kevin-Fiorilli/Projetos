@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <style>
+        /* Declarações gerais */
+
+    * {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Courier New', Courier, monospace;
+    }
+
+html, body {
+    width: 100vw;
+    height: 100vh;
+    background-color: #233eff;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: white;
+    padding: 10px;
+    text-shadow: 2px 2px 0px #131f7a;
+}
+
+        /* declarações retrato */
+
+ @media screen and (orientation: portrait){
+    
+body {
+    background: url(img/cev-portrait.jpg) no-repeat;
+     background-size: contain;
+     background-position: center bottom;
+
+}
+ }
+
+        /* declarações  paisagem */
+
+        @media screen and (orientation: landscape){
+            
+            body {
+    background: url(img/cev-landscape.jpg) no-repeat;
+    background-position:  center ;
+}
+        }
+    </style>
+</head> 
+<body>
+       <h1>Mude a orientação do seu dispositivo</h1>
+</body>
+</html>

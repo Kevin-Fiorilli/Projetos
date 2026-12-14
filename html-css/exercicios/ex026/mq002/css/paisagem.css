@@ -1,0 +1,8 @@
+@charset "utf-8";
+
+/* Configuração aparelho deitado */
+
+body {
+    background: url(../img/cev-landscape.jpg) no-repeat;
+    background-position:  center ;
+}
