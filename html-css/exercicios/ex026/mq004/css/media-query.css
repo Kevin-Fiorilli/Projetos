@@ -2,4 +2,61 @@
 
 /* Todas as demais midias */
 
-@media print 
+/* Typical Device Breakpoints (Atualizado 2026)
+Pequenas telas: até 575px
+Celulares grandes: 576px até 767px
+Tablet: 768px até 991px
+Desktop: 992px até 1199px
+Grandes telas: acima de 1200px (1400px+ para monitores grandes)
+*/
+
+
+@media print {  /* IMpressao */
+ body {
+    background-image: url(../imagens/back-print.jpg); /*Desnecessario*/
+ }
+}
+
+@media screen and (min-width: 576px) and (max-width: 767px) { /* TABLET */
+  body {
+    background-image: url(../imagens/back-tablet.jpg);
+  }
+
+  img#Phone {display: none;}
+img#tablet {display: block;}
+img#print {display: none;}
+img#pc {display: none;}
+img#tv {display: none;}
+}
+
+main::after {
+    content: 'essa impressao foi feita pelo curso em video agredecimento pelo guanabara ';
+}
+
+@media screen and (min-width: 992px) and (max-width: 1199px) { /* DESKTOP  */
+ body {
+    background-image: url(../imagens/back-pc.jpg);
+ }
+
+ img#Phone {display: none;}
+img#tablet {display: none;}
+img#print {display: none;}
+img#pc {display: block;}
+img#tv {display: none;}
+}
+
+@media screen and (min-width: 1200px) { /* GRANDES TELAS  */
+body {
+    background-image: url(../imagens/back-tv.jpg);
+
+ img#Phone {display: none;}
+img#tablet {display: none;}
+img#print {display: none;}
+img#pc {display: none;}
+img#tv {display: block;}
+}
+
+main {
+    width: 700px;
+}
+}
