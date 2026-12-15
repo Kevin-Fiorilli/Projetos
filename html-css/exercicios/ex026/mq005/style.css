@@ -65,10 +65,19 @@ main {
 
 article > h2 {
     padding-bottom: 22px;
+    color: black;
 }
 
 article > p {
     text-align: justify;
     margin-bottom: 20px;
     text-indent: 21px;
+    color: black;
+}
+
+article {
+  border-radius: 15px; /* Arredonda todos os cantos igualmente */
+  overflow: hidden;    /* Garante que imagens ou conteúdos internos não vazem pelos cantos */
+  background-color: #f0f0f0;
+  padding: 20px;
 }

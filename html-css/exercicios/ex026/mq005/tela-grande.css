@@ -8,3 +8,20 @@ Desktop: 992px até 1199px
 Grandes telas: acima de 1200px (1400px+ para monitores grandes)
 */
 
+@media screen and (min-width: 767px) {
+  span#burger {
+    display: none;
+  }
+
+  menu {
+    display: block;
+  }
+
+  menu > ul > li {
+    display: inline-block;
+  }
+
+  main {
+    width: 767px;
+  }
+}

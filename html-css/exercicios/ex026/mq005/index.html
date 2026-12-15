@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="tela-grande.css">
     <title>Media Query</title>
 </head>
-<body>
+<body onresize="mudouTamanho()">
       <header>
         <h1>Meu Site</h1>
         <span id="burger" class="material-symbols-outlined" onclick="clickMenu()">menu</span>
@@ -31,9 +31,22 @@
                 </p>
                 <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sunt, nulla nemo. Dolor, vitae. Reprehenderit quisquam voluptatem laudantium aut? Recusandae beatae soluta officia temporibus quisquam placeat aperiam eaque quis dolor odio? Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus cum corporis magni itaque ad, illum quasi nisi molestiae dolore natus nostrum quae dicta vitae dolorem saepe recusandae enim modi maxime. Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia natus in beatae nostrum, ab magnam quisquam vel sunt molestias ipsa facere, illum sit, explicabo repellat fuga animi pariatur nam dolore.</p>
                 <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Temporibus similique accusamus eaque, suscipit distinctio magnam, rem inventore, saepe neque vero consectetur? Quod aut deleniti eveniet quidem dicta cumque maiores! Repellat. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aspernatur nisi dolorem rerum officiis eius voluptates possimus consectetur voluptate illum quidem. Porro repellat aliquid accusantium at officiis hic cum sint odio!</p>
+
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea ipsa, dolorum odit consequuntur labore beatae eligendi distinctio maiores amet. Qui veritatis accusamus eius temporibus rem. Accusantium maiores dolorem sint amet. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quae praesentium libero, molestiae laudantium ratione quibusdam maxime pariatur voluptates dolorum magnam labore nemo, vel voluptatem eum aliquid. Asperiores rem consequatur autem. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellat error, possimus omnis quasi, eligendi dignissimos quidem commodi mollitia velit architecto aut. Amet minima impedit vero velit commodi blanditiis perspiciatis doloribus? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Recusandae vero culpa laudantium aliquid fugit sit nemo, deserunt blanditiis? Placeat tenetur deleniti perferendis ex repellat natus dolorem aspernatur nulla quam consectetur! Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio expedita dolor fugiat numquam harum suscipit adipisci voluptate assumenda maiores, sapiente placeat et tenetur ut ullam vitae quod. Architecto, culpa praesentium? Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate suscipit doloremque cumque obcaecati fugit quod? Ab ea nihil porro, at dicta neque velit animi rerum libero sint magni? Sunt, veniam.</p>
+
+                <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod recusandae adipisci non dolores voluptatem, doloremque quidem placeat vitae a minus quibusdam! Nobis deleniti dolores fugiat at odio quaerat. Debitis, minima? Lorem ipsum dolor sit, amet consectetur adipisicing elit. Error expedita amet soluta minima asperiores. Molestias sit officia quos voluptas vero, quam nemo consequatur accusantium aspernatur adipisci ipsum libero! Quas, explicabo! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Harum vero, ex, tempore eum obcaecati nulla quia porro officiis hic similique adipisci labore eaque, aperiam nam vel illum soluta repudiandae error. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestiae dolores pariatur adipisci! Inventore porro beatae, libero earum ratione omnis ex mollitia. Minima ex illo provident eaque sequi repudiandae. Eligendi, perferendis. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fuga nostrum modi, fugiat eum reprehenderit dignissimos veniam consectetur magni eaque eos corporis rem soluta beatae quis obcaecati doloribus quam iste neque. Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio alias in facilis cupiditate temporibus quibusdam sequi ab odio vitae voluptatum sed, nemo eius, dolorum labore earum repudiandae repellendus inventore. Necessitatibus. Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam rerum repellat labore accusamus, doloribus doloremque maiores delectus, obcaecati impedit illum ex voluptatum! Aut, ipsum porro modi cumque rerum aspernatur enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi perspiciatis unde obcaecati error laborum iusto vel perferendis similique voluptas deserunt necessitatibus voluptatum assumenda libero, in ad debitis repudiandae delectus quia?</p>
         </article>
       </main>
       <script>
+
+         function mudouTamanho() {
+            if(window.innerWidth >= 767) {
+                itens.style.display = 'block'
+            }else{ 
+                itens.style.display = 'none'
+            }
+         }
+
         function clickMenu() {
             if(itens.style.display == 'block') {
                 itens.style.display = 'none'
